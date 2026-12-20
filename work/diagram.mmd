@@ -1,0 +1,9 @@
+flowchart LR
+  A[Shared tables<br/>store/product/calendar] --> B[Generate per-store<br/>price files]
+  B --> C{Pre-publication<br/>controls}
+  C -->|blocked: 10x price,<br/>illegal leaflet| X[Stop pipeline<br/>nothing reaches stores]
+  C -->|ready, signed<br/>SHA-256 manifest| D[Pilot ring<br/>10 stores/country]
+  D --> E[Remaining stores<br/>per national calendar]
+  E --> F[Acknowledgement<br/>release_log.csv]
+  F -->|3 missing acks| G[Selective retry]
+  F -->|wrong version| H[Rollback to previous<br/>approved version]

@@ -1,0 +1,45 @@
+name: Weekly price release
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Sunday 20:00 UTC = 22:00 Hamburg, before Monday activation
+    - cron: "0 20 * * 0"
+
+jobs:
+  generate-and-control:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate price files and run pre-publication controls
+        # Fails the pipeline if any file is BLOCKED (e.g. 10x price,
+        # illegal leaflet reduction) - nothing reaches the stores.
+        run: python3 work/price_release.py generate
+      - name: Upload manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: price-manifest
+          path: results/manifest.json
+
+  distribute:
+    needs: generate-and-control
+    runs-on: ubuntu-latest
+    environment: production   # manual approval gate before stores
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Staged distribution with acknowledgement journal
+        run: |
+          python3 work/price_release.py generate || true
+          python3 work/price_release.py distribute
+      - name: Upload acknowledgement journal
+        uses: actions/upload-artifact@v4
+        with:
+          name: ack-journal
+          path: results/ack_journal.csv

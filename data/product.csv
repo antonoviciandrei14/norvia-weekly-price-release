@@ -1,0 +1,61 @@
+﻿product_id,gtin_demo,name,category,pack,theme_id,assortment,is_rapidly_perishable,first_sale_date,cn_hs_code,eudr_in_scope,unit_cost_eur,retail_ron,retail_eur
+GR-101,5941000001011,Ulei extra virgin de masline,special_food,500ml,GR,SPECIAL_BUY,false,2027-01-10,15092000,false,3.85,34.99,6.99
+GR-102,5941000001028,Pasta de masline,special_food,190g,GR,SPECIAL_BUY,false,2027-01-10,20057000,false,1.35,12.99,2.59
+GR-103,5941000001035,Branza rece proaspata,fresh_dairy,200g,GR,SPECIAL_BUY,true,2027-01-10,04061050,false,1.15,10.99,2.19
+GR-104,5941000001042,Cafea in stil grec,special_food,200g,GR,SPECIAL_BUY,false,2027-04-24,09012100,true,2.1,19.99,3.99
+GR-105,5941000001059,Cupa de bucatarie,special_nonfood,1pc,GR,SPECIAL_BUY,false,2027-01-10,69111000,false,4.6,39.99,7.99
+IT-201,5941000002018,Paste italiene,special_food,500g,IT,SPECIAL_BUY,false,2025-05-01,19021910,false,1.1,12.49,2.49
+ND-301,5941000003015,Set de conservare,special_nonfood,1pc,ND,SPECIAL_BUY,false,2025-09-01,39241000,false,5.8,49.99,9.99
+EU-002,5941000004029,Bara de ciocolata neagra,ambient,100g,,PERMANENT,false,2024-05-01,18063210,true,0.65,6.49,1.29
+EU-004,5941000004043,Tocator de bucatarie din lemn,special_nonfood,1pc,HM,SPECIAL_BUY,false,2026-02-01,44191100,true,3.2,29.99,5.99
+FR-001,5942000000001,Rosii proaspete,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,1.1,9.99,1.99
+FR-002,5942000000002,Banane,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,0.85,7.49,1.49
+FR-003,5942000000003,Mere rosii,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,0.7,5.99,1.29
+FR-004,5942000000004,Salata verde,fresh_produce,1pc,,PERMANENT,true,2024-05-01,,false,0.55,4.99,0.99
+FR-005,5942000000005,Lapte integral,fresh_dairy,1L,,PERMANENT,true,2024-05-01,,false,0.75,6.99,1.39
+FR-006,5942000000006,Iaurt grecesc,fresh_dairy,400g,,PERMANENT,true,2024-05-01,,false,0.9,8.49,1.69
+FR-007,5942000000007,Unt 82%,fresh_dairy,200g,,PERMANENT,true,2024-05-01,,false,1.4,13.99,2.79
+FR-008,5942000000008,Piept de pui,fresh_meat,500g,,PERMANENT,true,2024-05-01,,false,2.4,19.99,4.49
+FR-009,5942000000009,Carne tocata,fresh_meat,500g,,PERMANENT,true,2024-05-01,,false,2.1,17.99,3.99
+FR-010,5942000000010,Paine rustica,bakery,500g,,PERMANENT,true,2024-05-01,,false,0.5,4.99,1.19
+FR-011,5942000000011,Croissant cu unt,bakery,70g,,PERMANENT,true,2024-05-01,,false,0.25,2.49,0.59
+FR-012,5942000000012,Capsuni caserola,fresh_produce,500g,,PERMANENT,true,2024-05-01,,false,1.8,14.99,2.99
+FR-013,5942000000013,Smantana 20%,fresh_dairy,400g,,PERMANENT,true,2024-05-01,,false,0.95,8.99,1.79
+FR-014,5942000000014,Castraveti,fresh_produce,1pc,,PERMANENT,true,2024-05-01,,false,0.45,3.99,0.89
+FR-015,5942000000015,Bagheta,bakery,250g,,PERMANENT,true,2024-05-01,,false,0.35,3.49,0.79
+AM-016,5942000000016,Faina alba,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.45,3.99,0.89
+AM-017,5942000000017,Zahar cristal,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.6,4.99,1.19
+AM-018,5942000000018,Orez bob lung,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.95,7.99,1.69
+AM-019,5942000000019,Ulei floarea soarelui,ambient,1L,,PERMANENT,false,2024-05-01,,false,1.15,8.99,1.99
+AM-020,5942000000020,Apa minerala,ambient,2L,,PERMANENT,false,2024-05-01,,false,0.25,2.99,0.59
+AM-021,5942000000021,Detergent rufe,ambient,2L,,PERMANENT,false,2024-05-01,,false,3.5,32.99,6.99
+AM-022,5942000000022,Hartie igienica,ambient,10pc,,PERMANENT,false,2024-05-01,,false,2.1,18.99,3.99
+AM-023,5942000000023,Conserva ton,ambient,160g,,PERMANENT,false,2024-05-01,,false,1.05,9.49,1.89
+AM-024,5942000000024,Sos de rosii,ambient,500g,,PERMANENT,false,2024-05-01,,false,0.65,5.99,1.19
+AM-025,5942000000025,Suc de portocale,ambient,1L,,PERMANENT,false,2024-05-01,,false,0.85,7.99,1.59
+SP-001,5943000000001,Special IT #1,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.36,40.14,8.03
+SP-002,5943000000002,Special AS #2,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,1.04,10.39,2.08
+SP-003,5943000000003,Special AL #3,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,4.48,39.74,7.95
+SP-004,5943000000004,Special HM #4,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,22.09,224.04,44.81
+SP-005,5943000000005,Special GD #5,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,20.22,210.44,42.09
+SP-006,5943000000006,Special FS #6,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,14.49,141.74,28.35
+SP-007,5943000000007,Special TL #7,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,13.44,123.94,24.79
+SP-008,5943000000008,Special IT #8,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.77,39.49,7.9
+SP-009,5943000000009,Special AS #9,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,2.54,20.99,4.2
+SP-010,5943000000010,Special AL #10,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,2.78,26.74,5.35
+SP-011,5943000000011,Special HM #11,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,20.43,193.89,38.78
+SP-012,5943000000012,Special GD #12,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,11.42,116.79,23.36
+SP-013,5943000000013,Special FS #13,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,19.32,178.29,35.66
+SP-014,5943000000014,Special TL #14,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,18.86,185.24,37.05
+SP-015,5943000000015,Special IT #15,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.82,49.89,9.98
+SP-016,5943000000016,Special AS #16,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,4.22,39.24,7.85
+SP-017,5943000000017,Special AL #17,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,3.54,30.99,6.2
+SP-018,5943000000018,Special HM #18,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,8.46,71.49,14.3
+SP-019,5943000000019,Special GD #19,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,13.35,139.94,27.99
+SP-020,5943000000020,Special FS #20,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,11.73,111.79,22.36
+SP-021,5943000000021,Special TL #21,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,22.59,210.19,42.04
+SP-022,5943000000022,Special IT #22,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,3.18,27.14,5.43
+SP-023,5943000000023,Special AS #23,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,3.65,31.44,6.29
+SP-024,5943000000024,Special AL #24,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,1.66,16.79,3.36
+SP-025,5943000000025,Special HM #25,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,8.95,83.19,16.64
+SP-026,5943000000026,Special GD #26,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,12.4,109.24,21.85

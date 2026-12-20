@@ -1,0 +1,16 @@
+Generated 720 signed price files (6 weeks x 120 stores)
+READY: 717  BLOCKED: 3
+  BLOCKED 2027-W18 RO-A-001: GR-101: jump 900% (34.99 -> 349.9)
+  BLOCKED 2027-W18 RO-A-003: GR-101: promo 24.99 not below 30-day prior 24.99 (leaflet rule)
+  BLOCKED 2027-W19 RO-A-001: GR-101: jump 93% (349.9 -> 26.24)
+Signed manifest hash : 5e740c648e4e614a...
+Tampered file hash   : c19293b499fde36a...
+Tampered file REJECTED
+Distributed 717 files, pilot ring 10/country first, activation per local calendar
+Missing acknowledgements: 3 (selective retry only)
+  2027-W18.1 AT-E-001: no ack -> retry queued, activation 2027-05-03T07:00 local
+  2027-W18.1 BE-N-001: no ack -> retry queued, activation 2027-05-03T07:00 local
+  2027-W18.1 RO-A-002: no ack -> retry queued, activation 2027-05-03T07:00 local
+Single activation verified: True (717 releases, no duplicates)
+Rollback RO-A-001: 2027-W19.1 (e1ac6c516aa9...) -> previous approved 2027-W18.1 (fd7b92885f83...)
+Validity checked: previous version re-activated only for its original business dates; expired promotions stay expired.
