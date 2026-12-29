@@ -82,26 +82,42 @@ def controls(rows, prev_rows):
                               f"({prev[r['product_id']]} -> {price})")
     return errors
 
+def write_price_file(week, sid, rows, status):
+    """Write the real per-store price file; blocked files go to quarantine."""
+    folder = RESULTS / "price_files" / week
+    if status == "BLOCKED":
+        folder = folder / "quarantine"
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / f"{sid}.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader(); w.writerows(rows)
+
 def generate():
     stores, products = load("store.csv"), load("product.csv")
     files = build_prices(stores, products)
     RESULTS.mkdir(exist_ok=True)
     manifest = []
-    for i, week in enumerate(WEEKS):
+    last_approved = {}  # store_id -> rows of last READY version
+    for week in WEEKS:
         for store in stores:
             sid = store["store_id"]
             rows = files[(week, sid)]
-            prev = files.get((WEEKS[i - 1], sid)) if i else None
-            errors = controls(rows, prev)
+            # Variation is checked against the last APPROVED version,
+            # never against a blocked one (no cascade blocking).
+            errors = controls(rows, last_approved.get(sid))
             payload = payload_of(rows)
             if len(payload) > MAX_FILE_BYTES:
                 errors.append(f"file too large: {len(payload)} bytes")
+            status = "BLOCKED" if errors else "READY"
+            if status == "READY":
+                last_approved[sid] = rows
+            write_price_file(week, sid, rows, status)
             manifest.append({
                 "week": week, "store_id": sid, "country": store["country_code"],
                 "time_zone": store["time_zone"], "version": f"{week}.1",
                 "sha256": hashlib.sha256(payload).hexdigest(),
                 "bytes": len(payload),
-                "status": "BLOCKED" if errors else "READY", "errors": errors})
+                "status": status, "errors": errors})
     (RESULTS / "manifest.json").write_text(json.dumps(manifest, indent=1))
     blocked = [m for m in manifest if m["status"] == "BLOCKED"]
     print(f"Generated {len(manifest)} signed price files "
@@ -120,8 +136,8 @@ def verify():
     rows[0]["price"] = "0.01"  # tamper after signing
     bad = hashlib.sha256(payload_of(rows)).hexdigest()
     ok = good != bad
-    print(f"Signed manifest hash : {good[:16]}...")
-    print(f"Tampered file hash   : {bad[:16]}...")
+    print(f"Signed file hash (2027-W18 RO-A-004): {good[:16]}...")
+    print(f"Tampered file hash                  : {bad[:16]}...")
     print("Tampered file REJECTED" if ok else "ERROR: tamper not detected")
     return 0 if ok else 1
 
@@ -176,7 +192,10 @@ def distribute():
 
 def rollback(store_id):
     manifest = json.loads((RESULTS / "manifest.json").read_text())
-    mine = [m for m in manifest if m["store_id"] == store_id]
+    # Rollback only ever targets an APPROVED (READY) version;
+    # blocked versions are skipped, never re-activated.
+    mine = [m for m in manifest
+            if m["store_id"] == store_id and m["status"] == "READY"]
     if len(mine) < 2:
         print(f"No previous approved version for {store_id}"); return 1
     last, prev = mine[-1], mine[-2]

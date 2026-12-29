@@ -44,7 +44,7 @@ Simulation on the shared tables v1.0 (SEED 20270503): 120 stores
 (45 RO, 41 BE, 34 AT) over 6 weeks, 720 signed price files. Two faults
 injected as required: an olive-oil price ten times too high
 (349.90 instead of 34.99 RON, +900%) and one distribution without
-acknowledgement from 3 stores. Results: 717 files READY, 3 BLOCKED –
+acknowledgement from 3 stores. Results: 718 files READY, 2 BLOCKED –
 the 10x price and the illegal leaflet reduction (promo 24.99, 30-day
 prior 24.99) are stopped before distribution; the 3 missing
 acknowledgements (one per country, 2027-W18) are queued for selective

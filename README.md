@@ -9,7 +9,9 @@ to stores, so that Monday has no wrong prices.
    (v1.0, SEED 20270503), versioned and signed (SHA-256 manifest);
    a tampered file is rejected (`verify`).
 2. Pre-publication controls: 30-day prior-price rule (Data Analyst #4),
-   file-size interval, implausible variation. The injected 10x olive-oil
+   file-size interval, implausible variation vs the last APPROVED
+   version (blocked versions never become the comparison baseline).
+   The injected 10x olive-oil
    price and the illegal Greek-week leaflet reduction are BLOCKED.
 3. Distribution separated from local activation, per national calendar
    (`calendar.csv`: `sent_utc` vs `active_utc`), pilot ring of
@@ -44,4 +46,5 @@ GitHub Actions workflow: `.github/workflows/price-release.yml`
 ## Layout
 - `data/` shared tables from the Data Engineer (store, product, week, calendar)
 - `work/` code
-- `results/` manifest.json, release_log.csv
+- `results/` manifest.json, release_log.csv, price_files/<week>/<store>.csv
+  (718 READY files; the 2 BLOCKED files are in price_files/2027-W18/quarantine/)

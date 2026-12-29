@@ -6611,10 +6611,8 @@
   "version": "2027-W19.1",
   "sha256": "e1ac6c516aa96bcb26e0245925dbf90dbbe560979c95471ff7727542e1c9b520",
   "bytes": 7782,
-  "status": "BLOCKED",
-  "errors": [
-   "GR-101: jump 93% (349.9 -> 26.24)"
-  ]
+  "status": "READY",
+  "errors": []
  },
  {
   "week": "2027-W19",

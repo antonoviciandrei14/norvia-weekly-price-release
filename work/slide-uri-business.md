@@ -29,7 +29,7 @@
 
 ## Script demo 3-5 minute
 1. (30s) Problema: preț greșit luni, introducere manuală, fără rollback.
-2. (60s) Rulăm generate: 720 de fișiere, 3 blocate, arătăm prețul de
+2. (60s) Rulăm generate: 720 de fișiere, 2 blocate, arătăm prețul de
    zece ori prea mare și cazul din pliant oprite.
 3. (30s) Verify: fișierul modificat e respins.
 4. (60s) Distribute: grup pilot 10 pe țară, jurnalul release_log.csv,
