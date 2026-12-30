@@ -1,61 +1,301 @@
-﻿product_id,gtin_demo,name,category,pack,theme_id,assortment,is_rapidly_perishable,first_sale_date,cn_hs_code,eudr_in_scope,unit_cost_eur,retail_ron,retail_eur
-GR-101,5941000001011,Ulei extra virgin de masline,special_food,500ml,GR,SPECIAL_BUY,false,2027-01-10,15092000,false,3.85,34.99,6.99
-GR-102,5941000001028,Pasta de masline,special_food,190g,GR,SPECIAL_BUY,false,2027-01-10,20057000,false,1.35,12.99,2.59
-GR-103,5941000001035,Branza rece proaspata,fresh_dairy,200g,GR,SPECIAL_BUY,true,2027-01-10,04061050,false,1.15,10.99,2.19
-GR-104,5941000001042,Cafea in stil grec,special_food,200g,GR,SPECIAL_BUY,false,2027-04-24,09012100,true,2.1,19.99,3.99
-GR-105,5941000001059,Cupa de bucatarie,special_nonfood,1pc,GR,SPECIAL_BUY,false,2027-01-10,69111000,false,4.6,39.99,7.99
-IT-201,5941000002018,Paste italiene,special_food,500g,IT,SPECIAL_BUY,false,2025-05-01,19021910,false,1.1,12.49,2.49
-ND-301,5941000003015,Set de conservare,special_nonfood,1pc,ND,SPECIAL_BUY,false,2025-09-01,39241000,false,5.8,49.99,9.99
-EU-002,5941000004029,Bara de ciocolata neagra,ambient,100g,,PERMANENT,false,2024-05-01,18063210,true,0.65,6.49,1.29
-EU-004,5941000004043,Tocator de bucatarie din lemn,special_nonfood,1pc,HM,SPECIAL_BUY,false,2026-02-01,44191100,true,3.2,29.99,5.99
-FR-001,5942000000001,Rosii proaspete,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,1.1,9.99,1.99
-FR-002,5942000000002,Banane,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,0.85,7.49,1.49
-FR-003,5942000000003,Mere rosii,fresh_produce,1kg,,PERMANENT,true,2024-05-01,,false,0.7,5.99,1.29
-FR-004,5942000000004,Salata verde,fresh_produce,1pc,,PERMANENT,true,2024-05-01,,false,0.55,4.99,0.99
-FR-005,5942000000005,Lapte integral,fresh_dairy,1L,,PERMANENT,true,2024-05-01,,false,0.75,6.99,1.39
-FR-006,5942000000006,Iaurt grecesc,fresh_dairy,400g,,PERMANENT,true,2024-05-01,,false,0.9,8.49,1.69
-FR-007,5942000000007,Unt 82%,fresh_dairy,200g,,PERMANENT,true,2024-05-01,,false,1.4,13.99,2.79
-FR-008,5942000000008,Piept de pui,fresh_meat,500g,,PERMANENT,true,2024-05-01,,false,2.4,19.99,4.49
-FR-009,5942000000009,Carne tocata,fresh_meat,500g,,PERMANENT,true,2024-05-01,,false,2.1,17.99,3.99
-FR-010,5942000000010,Paine rustica,bakery,500g,,PERMANENT,true,2024-05-01,,false,0.5,4.99,1.19
-FR-011,5942000000011,Croissant cu unt,bakery,70g,,PERMANENT,true,2024-05-01,,false,0.25,2.49,0.59
-FR-012,5942000000012,Capsuni caserola,fresh_produce,500g,,PERMANENT,true,2024-05-01,,false,1.8,14.99,2.99
-FR-013,5942000000013,Smantana 20%,fresh_dairy,400g,,PERMANENT,true,2024-05-01,,false,0.95,8.99,1.79
-FR-014,5942000000014,Castraveti,fresh_produce,1pc,,PERMANENT,true,2024-05-01,,false,0.45,3.99,0.89
-FR-015,5942000000015,Bagheta,bakery,250g,,PERMANENT,true,2024-05-01,,false,0.35,3.49,0.79
-AM-016,5942000000016,Faina alba,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.45,3.99,0.89
-AM-017,5942000000017,Zahar cristal,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.6,4.99,1.19
-AM-018,5942000000018,Orez bob lung,ambient,1kg,,PERMANENT,false,2024-05-01,,false,0.95,7.99,1.69
-AM-019,5942000000019,Ulei floarea soarelui,ambient,1L,,PERMANENT,false,2024-05-01,,false,1.15,8.99,1.99
-AM-020,5942000000020,Apa minerala,ambient,2L,,PERMANENT,false,2024-05-01,,false,0.25,2.99,0.59
-AM-021,5942000000021,Detergent rufe,ambient,2L,,PERMANENT,false,2024-05-01,,false,3.5,32.99,6.99
-AM-022,5942000000022,Hartie igienica,ambient,10pc,,PERMANENT,false,2024-05-01,,false,2.1,18.99,3.99
-AM-023,5942000000023,Conserva ton,ambient,160g,,PERMANENT,false,2024-05-01,,false,1.05,9.49,1.89
-AM-024,5942000000024,Sos de rosii,ambient,500g,,PERMANENT,false,2024-05-01,,false,0.65,5.99,1.19
-AM-025,5942000000025,Suc de portocale,ambient,1L,,PERMANENT,false,2024-05-01,,false,0.85,7.99,1.59
-SP-001,5943000000001,Special IT #1,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.36,40.14,8.03
-SP-002,5943000000002,Special AS #2,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,1.04,10.39,2.08
-SP-003,5943000000003,Special AL #3,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,4.48,39.74,7.95
-SP-004,5943000000004,Special HM #4,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,22.09,224.04,44.81
-SP-005,5943000000005,Special GD #5,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,20.22,210.44,42.09
-SP-006,5943000000006,Special FS #6,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,14.49,141.74,28.35
-SP-007,5943000000007,Special TL #7,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,13.44,123.94,24.79
-SP-008,5943000000008,Special IT #8,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.77,39.49,7.9
-SP-009,5943000000009,Special AS #9,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,2.54,20.99,4.2
-SP-010,5943000000010,Special AL #10,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,2.78,26.74,5.35
-SP-011,5943000000011,Special HM #11,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,20.43,193.89,38.78
-SP-012,5943000000012,Special GD #12,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,11.42,116.79,23.36
-SP-013,5943000000013,Special FS #13,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,19.32,178.29,35.66
-SP-014,5943000000014,Special TL #14,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,18.86,185.24,37.05
-SP-015,5943000000015,Special IT #15,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,4.82,49.89,9.98
-SP-016,5943000000016,Special AS #16,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,4.22,39.24,7.85
-SP-017,5943000000017,Special AL #17,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,3.54,30.99,6.2
-SP-018,5943000000018,Special HM #18,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,8.46,71.49,14.3
-SP-019,5943000000019,Special GD #19,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,13.35,139.94,27.99
-SP-020,5943000000020,Special FS #20,special_nonfood,1pc,FS,SPECIAL_BUY,false,2024-05-06,,false,11.73,111.79,22.36
-SP-021,5943000000021,Special TL #21,special_nonfood,1pc,TL,SPECIAL_BUY,false,2024-05-06,,false,22.59,210.19,42.04
-SP-022,5943000000022,Special IT #22,special_food,250g,IT,SPECIAL_BUY,false,2024-05-06,,false,3.18,27.14,5.43
-SP-023,5943000000023,Special AS #23,special_food,250g,AS,SPECIAL_BUY,false,2024-05-06,,false,3.65,31.44,6.29
-SP-024,5943000000024,Special AL #24,special_food,250g,AL,SPECIAL_BUY,false,2024-05-06,,false,1.66,16.79,3.36
-SP-025,5943000000025,Special HM #25,special_nonfood,1pc,HM,SPECIAL_BUY,false,2024-05-06,,false,8.95,83.19,16.64
-SP-026,5943000000026,Special GD #26,special_nonfood,1pc,GD,SPECIAL_BUY,false,2024-05-06,,false,12.4,109.24,21.85
+﻿product_id,gtin_demo,name,category,pack,theme_id
+GR-101,5941000001011,Ulei extra virgin de masline,special_food,500ml,GR
+GR-102,5941000001028,Pasta de masline,special_food,190g,GR
+GR-103,5941000001035,Branza rece proaspata,fresh_dairy,200g,GR
+GR-104,5941000001042,Cafea in stil grec,special_food,200g,GR
+GR-105,5941000001059,Cupa de bucatarie,special_nonfood,1pc,GR
+IT-201,5941000002018,Paste italiene,special_food,500g,IT
+ND-301,5941000003015,Set de conservare,special_nonfood,1pc,ND
+EU-002,5941000004029,Bara de ciocolata neagra,ambient,100g,
+EU-004,5941000004043,Tocator de bucatarie din lemn,special_nonfood,1pc,HM
+FR-001,5942000000001,Rosii proaspete,fresh_produce,1kg,
+FR-002,5942000000002,Banane,fresh_produce,1kg,
+FR-003,5942000000003,Mere rosii,fresh_produce,1kg,
+FR-004,5942000000004,Salata verde,fresh_produce,1pc,
+FR-005,5942000000005,Lapte integral,fresh_dairy,1L,
+FR-006,5942000000006,Iaurt grecesc,fresh_dairy,400g,
+FR-007,5942000000007,Unt 82%,fresh_dairy,200g,
+FR-008,5942000000008,Piept de pui,fresh_meat,500g,
+FR-009,5942000000009,Carne tocata,fresh_meat,500g,
+FR-010,5942000000010,Paine rustica,bakery,500g,
+FR-011,5942000000011,Croissant cu unt,bakery,70g,
+FR-012,5942000000012,Capsuni caserola,fresh_produce,500g,
+FR-013,5942000000013,Smantana 20%,fresh_dairy,400g,
+FR-014,5942000000014,Castraveti,fresh_produce,1pc,
+FR-015,5942000000015,Bagheta,bakery,250g,
+AM-016,5942000000016,Faina alba,ambient,1kg,
+AM-017,5942000000017,Zahar cristal,ambient,1kg,
+AM-018,5942000000018,Orez bob lung,ambient,1kg,
+AM-019,5942000000019,Ulei floarea soarelui,ambient,1L,
+AM-020,5942000000020,Apa minerala,ambient,2L,
+AM-021,5942000000021,Detergent rufe,ambient,2L,
+AM-022,5942000000022,Hartie igienica,ambient,10pc,
+AM-023,5942000000023,Conserva ton,ambient,160g,
+AM-024,5942000000024,Sos de rosii,ambient,500g,
+AM-025,5942000000025,Suc de portocale,ambient,1L,
+SP-001,5943000000001,Pesto alla Genovese,special_food,250g,IT
+SP-002,5943000000002,Sos de soia cu susan,special_food,250g,AS
+SP-003,5943000000003,Branza alpina maturata felii,special_food,250g,AL
+SP-004,5943000000004,Set organizator frigider,special_nonfood,1pc,HM
+SP-005,5943000000005,Foarfeca de gradina ergonomica,special_nonfood,1pc,GD
+SP-006,5943000000006,Tricou bumbac organic unisex,special_nonfood,1pc,FS
+SP-007,5943000000007,Trusa biti si surubelnita cu clichet,special_nonfood,1pc,TL
+SP-008,5943000000008,Gnocchi de cartofi artizanali,special_food,250g,IT
+SP-009,5943000000009,Taitei udon in stil asiatic,special_food,250g,AS
+SP-010,5943000000010,Covrigei bavarezi cu sare,special_food,250g,AL
+SP-011,5943000000011,Lampa de masa cu incarcare USB,special_nonfood,1pc,HM
+SP-012,5943000000012,Ghiveci ceramic cu auto-udare,special_nonfood,1pc,GD
+SP-013,5943000000013,Hanorac sport cu fermoar,special_nonfood,1pc,FS
+SP-014,5943000000014,Ruleta metalica 5m cu blocare,special_nonfood,1pc,TL
+SP-015,5943000000015,Cantuccini cu migdale,special_food,250g,IT
+SP-016,5943000000016,Sos sweet chili thailandez,special_food,250g,AS
+SP-017,5943000000017,Strudel vienez cu mere ambalat,special_food,250g,AL
+SP-018,5943000000018,Perna decorativa bumbac 45x45cm,special_nonfood,1pc,HM
+SP-019,5943000000019,Set 3 unelte gradinarit inox,special_nonfood,1pc,GD
+SP-020,5943000000020,Pantaloni trening bumbac,special_nonfood,1pc,FS
+SP-021,5943000000021,Lanterna LED reincarcabila atelier,special_nonfood,1pc,TL
+SP-022,5943000000022,Grisine italiene cu rozmarin,special_food,250g,IT
+SP-023,5943000000023,Chipsuri de alge nori cu susan,special_food,250g,AS
+SP-024,5943000000024,Muesli alpin cu fructe uscate,special_food,250g,AL
+SP-025,5943000000025,Caserola sticla termorezistenta,special_nonfood,1pc,HM
+SP-026,5943000000026,Furtun gradina extensibil 15m,special_nonfood,1pc,GD
+FR-016,5942100000016,Rosii cherry caserola,fresh_produce,250g,
+FR-017,5942100000017,Rosii Roma,fresh_produce,1kg,
+FR-018,5942100000018,Ardei gras rosu,fresh_produce,500g,
+FR-019,5942100000019,Ardei gras galben,fresh_produce,500g,
+FR-020,5942100000020,Ardei kapia,fresh_produce,500g,
+FR-021,5942100000021,Ardei iute verde,fresh_produce,100g,
+FR-022,5942100000022,Castraveti cornison,fresh_produce,500g,
+FR-023,5942100000023,Dovlecei proaspeti,fresh_produce,1kg,
+FR-024,5942100000024,Vinete proaspete,fresh_produce,1kg,
+FR-025,5942100000025,Morcovi la punga,fresh_produce,1kg,
+FR-026,5942100000026,Cartofi albi noi,fresh_produce,2kg,
+FR-027,5942100000027,Cartofi rosii,fresh_produce,2kg,
+FR-028,5942100000028,Cartofi dulci,fresh_produce,1kg,
+FR-029,5942100000029,Ceapa galbena,fresh_produce,1kg,
+FR-030,5942100000030,Ceapa rosie,fresh_produce,500g,
+FR-031,5942100000031,Ceapa verde legatura,fresh_produce,150g,
+FR-032,5942100000032,Usturoi alb plasa,fresh_produce,250g,
+FR-033,5942100000033,Varza alba,fresh_produce,1kg,
+FR-034,5942100000034,Varza rosie,fresh_produce,1kg,
+FR-035,5942100000035,Conopida proaspata,fresh_produce,1kg,
+FR-036,5942100000036,Broccoli proaspat,fresh_produce,500g,
+FR-037,5942100000037,Spanac baby caserola,fresh_produce,125g,
+FR-038,5942100000038,Rucola caserola,fresh_produce,100g,
+FR-039,5942100000039,Salata iceberg,fresh_produce,400g,
+FR-040,5942100000040,Mix salata crocanta,fresh_produce,150g,
+FR-041,5942100000041,Ridichi rosii legatura,fresh_produce,200g,
+FR-042,5942100000042,Sfecla rosie proaspata,fresh_produce,1kg,
+FR-043,5942100000043,Telina radacina,fresh_produce,500g,
+FR-044,5942100000044,Telina apio tije,fresh_produce,400g,
+FR-045,5942100000045,Praz proaspat,fresh_produce,500g,
+FR-046,5942100000046,Ciuperci champignon albe,fresh_produce,500g,
+FR-047,5942100000047,Ciuperci champignon brune,fresh_produce,400g,
+FR-048,5942100000048,Ciuperci pleurotus,fresh_produce,300g,
+FR-049,5942100000049,Fasole verde pastai,fresh_produce,500g,
+FR-050,5942100000050,Sparanghel verde,fresh_produce,250g,
+FR-051,5942100000051,Avocado copt,fresh_produce,300g,
+FR-052,5942100000052,Patrunjel verde legatura,fresh_produce,50g,
+FR-053,5942100000053,Marar verde legatura,fresh_produce,50g,
+FR-054,5942100000054,Busuioc proaspat ghiveci,fresh_produce,100g,
+FR-055,5942100000055,Mere verzi Granny Smith,fresh_produce,1kg,
+FR-056,5942100000056,Mere Golden,fresh_produce,1kg,
+FR-057,5942100000057,Pere Conference,fresh_produce,1kg,
+FR-058,5942100000058,Pere Abate,fresh_produce,1kg,
+FR-059,5942100000059,Portocale plasa,fresh_produce,2kg,
+FR-060,5942100000060,Clementine plasa,fresh_produce,1kg,
+FR-061,5942100000061,Lamai plasa,fresh_produce,500g,
+FR-062,5942100000062,Lime plasa,fresh_produce,250g,
+FR-063,5942100000063,Grapefruit rosu,fresh_produce,1kg,
+FR-064,5942100000064,Kiwi caserola,fresh_produce,500g,
+FR-065,5942100000065,Struguri albi fara samburi,fresh_produce,500g,
+FR-066,5942100000066,Struguri rosii,fresh_produce,500g,
+FR-067,5942100000067,Afine caserola,fresh_produce,125g,
+FR-068,5942100000068,Zmeura caserola,fresh_produce,125g,
+FR-069,5942100000069,Mure caserola,fresh_produce,125g,
+FR-070,5942100000070,Piersici,fresh_produce,1kg,
+FR-071,5942100000071,Nectarine,fresh_produce,1kg,
+FR-072,5942100000072,Caise caserola,fresh_produce,500g,
+FR-073,5942100000073,Prune proaspete,fresh_produce,1kg,
+FR-074,5942100000074,Cirese caserola,fresh_produce,500g,
+FR-075,5942100000075,Pepene galben,fresh_produce,1.5kg,
+FR-076,5942100000076,Ananas intreg,fresh_produce,1.2kg,
+FR-077,5942100000077,Mango proaspat,fresh_produce,350g,
+FR-078,5942100000078,Rodie proaspata,fresh_produce,400g,
+FR-079,5942100000079,Dovleac placintar,fresh_produce,1kg,
+FR-080,5942100000080,Lapte semidegresat 1.5%,fresh_dairy,1L,
+FR-081,5942100000081,Lapte fara lactoza 1.5%,fresh_dairy,1L,
+FR-082,5942100000082,Lapte batut 2%,fresh_dairy,500ml,
+FR-083,5942100000083,Kefir 3.3%,fresh_dairy,500ml,
+FR-084,5942100000084,Sana 3.6%,fresh_dairy,500ml,
+FR-085,5942100000085,Ayran natural,fresh_dairy,330ml,
+FR-086,5942100000086,Iaurt natural 3.5%,fresh_dairy,400g,
+FR-087,5942100000087,Iaurt natural 1.5%,fresh_dairy,400g,
+FR-088,5942100000088,Iaurt de baut natural,fresh_dairy,330g,
+FR-089,5942100000089,Iaurt de baut cu capsuni,fresh_dairy,330g,
+FR-090,5942100000090,Iaurt cu fructe de padure,fresh_dairy,150g,
+FR-091,5942100000091,Iaurt cu piersici,fresh_dairy,150g,
+FR-092,5942100000092,Iaurt proteic Skyr natural,fresh_dairy,150g,
+FR-093,5942100000093,Iaurt proteic vanilie,fresh_dairy,200g,
+FR-094,5942100000094,Smantana fermentata 12%,fresh_dairy,400g,
+FR-095,5942100000095,Smantana pentru gatit 20%,fresh_dairy,200ml,
+FR-096,5942100000096,Smantana pentru frisca 30%,fresh_dairy,200ml,
+FR-097,5942100000097,Unt 65% grasime,fresh_dairy,200g,
+FR-098,5942100000098,Unt sarat 80%,fresh_dairy,200g,
+FR-099,5942100000099,Telemea proaspata de vaca,fresh_dairy,300g,
+FR-100,5942100000100,Telemea maturata de oaie,fresh_dairy,250g,
+FR-101,5942100000101,Telemea de capra,fresh_dairy,200g,
+FR-102,5942100000102,Branza de vaci cremoasa,fresh_dairy,250g,
+FR-103,5942100000103,Branza de vaci degresata,fresh_dairy,250g,
+FR-104,5942100000104,Branza perle Cottage,fresh_dairy,200g,
+FR-105,5942100000105,Crema de branza natur,fresh_dairy,200g,
+FR-106,5942100000106,Crema de branza cu verdeata,fresh_dairy,200g,
+FR-107,5942100000107,Mozzarella proaspata bila,fresh_dairy,125g,
+FR-108,5942100000108,Mozzarella mini bilute,fresh_dairy,150g,
+FR-109,5942100000109,Ricotta proaspata,fresh_dairy,250g,
+FR-110,5942100000110,Mascarpone,fresh_dairy,250g,
+FR-111,5942100000111,Cascaval clasic bloc,fresh_dairy,300g,
+FR-112,5942100000112,Cascaval afumat,fresh_dairy,300g,
+FR-113,5942100000113,Cascaval feliat Gouda,fresh_dairy,150g,
+FR-114,5942100000114,Cascaval feliat Edam,fresh_dairy,150g,
+FR-115,5942100000115,Cascaval feliat Emmentaler,fresh_dairy,150g,
+FR-116,5942100000116,Branza Cheddar felii,fresh_dairy,150g,
+FR-117,5942100000117,Branza Camembert,fresh_dairy,120g,
+FR-118,5942100000118,Branza Brie,fresh_dairy,150g,
+FR-119,5942100000119,Branza cu mucegai albastru,fresh_dairy,100g,
+FR-120,5942100000120,Branza Halloumi pentru gratar,fresh_dairy,225g,
+FR-121,5942100000121,Urda proaspata,fresh_dairy,300g,
+FR-122,5942100000122,Cas dulce proaspat,fresh_dairy,300g,
+FR-123,5942100000123,Budinca proteica ciocolata,fresh_dairy,200g,
+FR-124,5942100000124,Oua proaspete sol M 10 buc,fresh_dairy,600g,
+FR-125,5942100000125,Pulpe de pui dezosate,fresh_meat,500g,
+FR-126,5942100000126,Pulpe de pui superioare,fresh_meat,600g,
+FR-127,5942100000127,Pulpe de pui inferioare,fresh_meat,600g,
+FR-128,5942100000128,Aripi de pui proaspete,fresh_meat,500g,
+FR-129,5942100000129,Ficat de pui refrigerat,fresh_meat,500g,
+FR-130,5942100000130,Pui grill intreg refrigerat,fresh_meat,1.3kg,
+FR-131,5942100000131,Piept de curcan feliat,fresh_meat,400g,
+FR-132,5942100000132,Pulpa de curcan dezosata,fresh_meat,500g,
+FR-133,5942100000133,Carne tocata de curcan,fresh_meat,500g,
+FR-134,5942100000134,Ceafa de porc fara os,fresh_meat,500g,
+FR-135,5942100000135,Cotlet de porc fara os,fresh_meat,500g,
+FR-136,5942100000136,Pulpa de porc pentru gatit,fresh_meat,600g,
+FR-137,5942100000137,Muschiulet de porc,fresh_meat,400g,
+FR-138,5942100000138,Coaste de porc refrigerate,fresh_meat,600g,
+FR-139,5942100000139,Carne tocata de porc,fresh_meat,500g,
+FR-140,5942100000140,Carne tocata de vita,fresh_meat,500g,
+FR-141,5942100000141,Pulpa de vita refrigerata,fresh_meat,500g,
+FR-142,5942100000142,Antricot de vita feliat,fresh_meat,300g,
+FR-143,5942100000143,Burger de vita proaspat,fresh_meat,260g,
+FR-144,5942100000144,Mici proaspeti vita-porc,fresh_meat,500g,
+FR-145,5942100000145,Carnati proaspeti de porc,fresh_meat,500g,
+FR-146,5942100000146,Carnati subtiri grill,fresh_meat,400g,
+FR-147,5942100000147,File de somon refrigerat,fresh_meat,250g,
+FR-148,5942100000148,Pastrav eviscerat refrigerat,fresh_meat,400g,
+FR-149,5942100000149,Dorada proaspata refrigerata,fresh_meat,400g,
+FR-150,5942100000150,File de macrou refrigerat,fresh_meat,300g,
+FR-151,5942100000151,File de cod refrigerat,fresh_meat,300g,
+FR-152,5942100000152,Creveti prefierti refrigerati,fresh_meat,150g,
+FR-153,5942100000153,Sunca de pui feliata,fresh_meat,150g,
+FR-154,5942100000154,Sunca de curcan feliata,fresh_meat,150g,
+FR-155,5942100000155,Sunca Praga feliata,fresh_meat,150g,
+FR-156,5942100000156,Muschi file afumat feliat,fresh_meat,150g,
+FR-157,5942100000157,Bacon crud-uscat feliat,fresh_meat,150g,
+FR-158,5942100000158,Piept de pui marinat ierburi,fresh_meat,400g,
+FR-159,5942100000159,Frigarui de pui marinate,fresh_meat,400g,
+FR-160,5942100000160,Snitel de pui pane refrigerat,fresh_meat,350g,
+FR-161,5942100000161,Hummus clasic refrigerat,fresh_meat,200g,
+FR-162,5942100000162,Salata de icre crap refrigerata,fresh_meat,150g,
+FR-163,5942100000163,Paine alba feliata,bakery,500g,
+FR-164,5942100000164,Paine integrala cu seminte,bakery,500g,
+FR-165,5942100000165,Paine de secara,bakery,500g,
+FR-166,5942100000166,Paine cu maia artizanala,bakery,600g,
+FR-167,5942100000167,Paine cu cartofi,bakery,500g,
+FR-168,5942100000168,Paine toast alba,bakery,500g,
+FR-169,5942100000169,Paine toast integrala,bakery,500g,
+FR-170,5942100000170,Paine multicereale,bakery,450g,
+FR-171,5942100000171,Paine graham,bakery,400g,
+FR-172,5942100000172,Paine cu nuci,bakery,400g,
+FR-173,5942100000173,Paine cu masline,bakery,400g,
+FR-174,5942100000174,Baguette cu seminte,bakery,250g,
+FR-175,5942100000175,Ciabatta clasica,bakery,300g,
+FR-176,5942100000176,Ciabatta cu rozmarin,bakery,300g,
+FR-177,5942100000177,Focaccia cu ulei de masline,bakery,250g,
+FR-178,5942100000178,Chifla Kaiser,bakery,60g,
+FR-179,5942100000179,Chifla integrala cu seminte,bakery,70g,
+FR-180,5942100000180,Chifla pentru burger brioche,bakery,240g,
+FR-181,5942100000181,Lipie libaneza alba,bakery,320g,
+FR-182,5942100000182,Lipie integrala,bakery,320g,
+FR-183,5942100000183,Covrig bavarez cu sare,bakery,85g,
+FR-184,5942100000184,Covrig cu susan,bakery,90g,
+FR-185,5942100000185,Covrig cu mac,bakery,90g,
+FR-186,5942100000186,Croissant cu ciocolata,bakery,80g,
+FR-187,5942100000187,Croissant cu vanilie,bakery,80g,
+FR-188,5942100000188,Melc cu scortisoara,bakery,95g,
+FR-189,5942100000189,Melc cu stafide,bakery,95g,
+FR-190,5942100000190,Strudel cu mere proaspat,bakery,110g,
+FR-191,5942100000191,Strudel cu visine proaspat,bakery,110g,
+FR-192,5942100000192,Pateu cu branza sarata,bakery,100g,
+FR-193,5942100000193,Pateu cu ciuperci,bakery,100g,
+FR-194,5942100000194,Placinta cu branza dulce,bakery,120g,
+FR-195,5942100000195,Placinta cu dovleac,bakery,120g,
+FR-196,5942100000196,Gogoasa cu glazura ciocolata,bakery,65g,
+FR-197,5942100000197,Gogoasa cu umplutura capsuni,bakery,70g,
+FR-198,5942100000198,Briosa cu afine,bakery,90g,
+FR-199,5942100000199,Cozonac cu nuca si cacao,bakery,500g,
+GR-106,5944000000001,Masline Kalamata in saramura,special_food,350g,GR
+GR-107,5944000000002,Halva greceasca cu fistic,special_food,250g,GR
+GR-108,5944000000003,Tava ceramica mediteraneana,special_nonfood,1pc,GR
+IT-202,5944000000004,Rosii decojite San Marzano conserva,special_food,400g,IT
+IT-203,5944000000005,Masina manuala de facut paste,special_nonfood,1pc,IT
+IT-204,5944000000006,Ulei aromatizat cu trufe negre,special_food,250ml,IT
+ND-302,5944000000007,Gem nordic de fructe de padure,special_food,340g,ND
+ND-303,5944000000008,Paine crocanta de secara Knackebrot,special_food,250g,ND
+ND-304,5944000000009,Biscuiti nordici cu fulgi de ovaz,special_food,300g,ND
+ND-305,5944000000010,Somon afumat la conserva in ulei,special_food,150g,ND
+ND-306,5944000000011,Patura fleece model scandinav,special_nonfood,1pc,ND
+ND-307,5944000000012,Cana ceramica nordica 350ml,special_nonfood,2pc,ND
+IB-401,5944000000013,Suc de portocale iberice presat,special_food,1L,IB
+IB-402,5944000000014,Rosii tocate iberice la conserva,special_food,400g,IB
+IB-403,5944000000015,Orez Bomba pentru paella,special_food,1kg,IB
+IB-404,5944000000016,Cos de picnic termoizolant pliabil,special_nonfood,1pc,IB
+IB-405,5944000000017,Sardine portugheze in ulei de masline,special_food,120g,IB
+IB-406,5944000000018,Turron spaniol cu migdale,special_food,200g,IB
+IB-407,5944000000019,Tigaie paella din otel emailat 34cm,special_nonfood,1pc,IB
+FR-501,5944000000020,Felii de bagheta prajita cu usturoi,special_food,160g,FR
+FR-502,5944000000021,Gem frantuzesc de caise,special_food,370g,FR
+FR-503,5944000000022,Biscuiti sarati cu branza Comte,special_food,120g,FR
+FR-504,5944000000023,Tava de copt antiaderenta pentru tarte,special_nonfood,1pc,FR
+FR-505,5944000000024,Mustar Dijon clasic,special_food,200g,FR
+FR-506,5944000000025,Madlene frantuzesti cu unt,special_food,250g,FR
+FR-507,5944000000026,Vas ceramic pentru creme brulee,special_nonfood,4pc,FR
+AL-601,5944000000027,Suc tulbure de mere alpine,special_food,1L,AL
+AL-602,5944000000028,Fulgi de ovaz alpin integral,special_food,500g,AL
+AL-603,5944000000029,Termos inox dublu perete 750ml,special_nonfood,1pc,AL
+AL-604,5944000000030,Sticksuri bavareze cu sare grunjoasa,special_food,200g,AL
+AS-701,5944000000031,Lapte de cocos pentru gatit,special_food,400ml,AS
+AS-702,5944000000032,Pasta curry rosu thailandez,special_food,195g,AS
+AS-703,5944000000033,Tigaie wok din otel carbon 30cm,special_nonfood,1pc,AS
+HM-801,5944000000034,Oala de lut smaltuita pentru sarmale,special_nonfood,1pc,HM
+HM-802,5944000000035,Set 3 cutite bucatarie inox,special_nonfood,3pc,HM
+GD-901,5944000000036,Lampa solara LED pentru alee,special_nonfood,4pc,GD
+GD-902,5944000000037,Manusi de gradinarit impermeabile,special_nonfood,1pc,GD
+GD-903,5944000000038,Suport metalic pentru ghivece,special_nonfood,1pc,GD
+FS-911,5944000000039,Sosete sport bumbac 5 perechi,special_nonfood,5pc,FS
+FS-912,5944000000040,Geaca usoara impermeabila de ploaie,special_nonfood,1pc,FS
+FS-913,5944000000041,Pijama bumbac 2 piese,special_nonfood,1pc,FS
+FS-914,5944000000042,Rucsac urban pliabil 20L,special_nonfood,1pc,FS
+TL-921,5944000000043,Set chei tubulare si clichet 24 piese,special_nonfood,1pc,TL
+TL-922,5944000000044,Banda izolatoare si coliere cablu,special_nonfood,1pc,TL
+TL-923,5944000000045,Nivela cu bula din aluminiu 60cm,special_nonfood,1pc,TL
+TL-924,5944000000046,Pistol electric de lipit cu silicon,special_nonfood,1pc,TL
+AM-026,5944000000047,Paste fainoase penne,ambient,500g,
+AM-027,5944000000048,Fasole alba boabe conserva,ambient,400g,
+AM-028,5944000000049,Porumb dulce conserva,ambient,340g,
+AM-029,5944000000050,Mazare verde conserva,ambient,400g,
+AM-030,5944000000051,Ceai negru 25 plicuri,ambient,50g,
+AM-031,5944000000052,Biscuiti simpli petit beurre,ambient,300g,
+AM-032,5944000000053,Miere poliflora borcan,ambient,500g,
+AM-033,5944000000054,Sare iodata fina,ambient,1kg,
+AM-034,5944000000055,Otet din vin alb,ambient,1L,
+AM-035,5944000000056,Detergent vase lamaie,ambient,750ml,

@@ -40,8 +40,8 @@ artefacts in Azure Storage with event notifications for acknowledgements,
 region as a parameter in an EU region.
 
 ## Practical contribution and results
-Simulation on the shared tables v1.0 (SEED 20270503): 120 stores
-(45 RO, 41 BE, 34 AT) over 6 weeks, 720 signed price files. Two faults
+Simulation on the shared tables v2.2 (SEED 20270503): 120 stores
+(40 RO, 40 BE, 40 AT) over 6 weeks, 720 signed price files. Two faults
 injected as required: an olive-oil price ten times too high
 (349.90 instead of 34.99 RON, +900%) and one distribution without
 acknowledgement from 3 stores. Results: 718 files READY, 2 BLOCKED –

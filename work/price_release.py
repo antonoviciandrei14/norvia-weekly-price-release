@@ -13,7 +13,7 @@ Implements the five role tasks from the case guide:
  5. Rollback to the previous approved version per product/store/country,
     with validity check so an expired promotion is not reactivated.
 
-Data: shared tables v1.0, SEED 20270503, 120 stores, 6 weeks.
+Data: shared tables v2.2, SEED 20270503, 120 stores (40/40/40), 6 weeks.
 Usage: generate | distribute | verify | rollback --store RO-A-001
 """
 import argparse, csv, hashlib, json, random, sys
@@ -24,11 +24,12 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DATA, RESULTS = ROOT / "data", ROOT / "results"
 SEED = 20270503
-WEEKS = ["2027-W14", "2027-W15", "2027-W16", "2027-W17", "2027-W18", "2027-W19"]
+WEEKS = ["2027-W18", "2027-W19", "2027-W20", "2027-W21", "2027-W22", "2027-W23"]
 MAX_FILE_BYTES = 8 * 1024 * 1024
 MAX_PRICE_JUMP = 0.50
 PILOT_PER_COUNTRY = 10
 SILENT_W18 = {"RO-A-002", "BE-N-001", "AT-E-001"}  # injected: no ack
+CURRENCY = {"RO": "RON", "BE": "EUR", "AT": "EUR"}
 
 def load(name):
     with open(DATA / name, encoding="utf-8-sig", newline="") as f:
@@ -37,6 +38,15 @@ def load(name):
 def payload_of(rows):
     return json.dumps(rows, sort_keys=True).encode()
 
+def base_price(product, currency):
+    """v2.2 shared tables carry no prices: deterministic synthetic base
+    price per product (documented assumption), GR-101 = leaflet case."""
+    if product["product_id"] == "GR-101":
+        return 34.99 if currency == "RON" else 6.99
+    h = int(hashlib.sha256(product["product_id"].encode()).hexdigest()[:8], 16)
+    eur = 0.79 + (h % 2000) / 100.0
+    return round(eur * 5, 2) if currency == "RON" else round(eur, 2)
+
 def build_prices(stores, products):
     rng = random.Random(SEED)
     files = {}
@@ -44,23 +54,24 @@ def build_prices(stores, products):
         for store in stores:
             rows = []
             for p in products:
-                base = float(p["retail_ron"] if store["currency_code"] == "RON"
-                             else p["retail_eur"])
+                currency = CURRENCY[store["country_code"]]
+                base = base_price(p, currency)
                 factor = rng.choice([1.0, 1.0, 1.0, 0.85, 0.9, 0.75])
                 rows.append({
                     "product_id": p["product_id"], "gtin": p["gtin_demo"],
                     "price": f"{round(base * factor, 2):.2f}",
-                    "currency": store["currency_code"],
+                    "currency": currency,
                     "promo": "1" if factor < 1.0 else "0",
                     # 30-day prior price: placeholder = regular price until
                     # Data Analyst #4 delivers it (documented assumption)
                     "prior_price_30d": f"{base:.2f}",
                 })
             files[(week, store["store_id"])] = rows
-    # Injected fault 1: olive oil ten times too high (W18, RO-A-001)
-    for r in files[("2027-W18", "RO-A-001")]:
+    # Injected fault 1: olive oil ten times too high (W19, RO-A-001;
+    # W18 is the first pilot week, so no approved baseline exists yet)
+    for r in files[("2027-W19", "RO-A-001")]:
         if r["product_id"] == "GR-101":
-            r["price"] = f"{float(r['price']) * 10:.2f}"
+            r["price"], r["promo"] = "349.90", "0"  # 10x the 34.99 base
     # Leaflet case: Greek-week olive oil, promo 24.99, 30-day prior 24.99
     for r in files[("2027-W18", "RO-A-003")]:
         if r["product_id"] == "GR-101":
